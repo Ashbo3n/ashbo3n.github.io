@@ -1,9 +1,6 @@
 {
   "articles": [
-    "process-handles-access-rights.md",
-    "virtual-memory-regions-protection.md",
-    "reading-the-pe-header.md",
-    "thread-lifecycle-synchronization.md",
-    "apcs-alertable-execution.md"
+    "aes-encrypted-shellcode-delivery-over-network-using-early-bird-injection.md",
+    "classic-dll-injection-ashbo3n.md"
   ]
 }
