@@ -1,0 +1,28 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "file": "mapping-authentication-boundary.md"
+    },
+    {
+      "id": "2",
+      "file": "reviewing-windows-service-permissions.md"
+    },
+    {
+      "id": "3",
+      "file": "following-nested-group-permissions.md"
+    },
+    {
+      "id": "4",
+      "file": "comparing-http-request-parsing.md"
+    },
+    {
+      "id": "5",
+      "file": "understanding-process-security-context.md"
+    },
+    {
+      "id": "6",
+      "file": "auditing-group-policy-delegation.md"
+    }
+  ]
+}
