@@ -1,0 +1,25 @@
+{
+  "apis": [
+    "openprocess.md",
+    "closehandle.md",
+    "getcurrentprocessid.md",
+    "readprocessmemory.md",
+    "writeprocessmemory.md",
+    "virtualalloc.md",
+    "virtualfree.md",
+    "virtualprotect.md",
+    "virtualquery.md",
+    "createthread.md",
+    "waitforsingleobject.md",
+    "queueuserapc.md",
+    "getmodulehandlew.md",
+    "getprocaddress.md",
+    "isdebuggerpresent.md",
+    "getlasterror.md",
+    "createtoolhelp32snapshot.md",
+    "process32firstw.md",
+    "createfilew.md",
+    "readfile.md",
+    "writefile.md"
+  ]
+}
