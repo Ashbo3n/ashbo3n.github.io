@@ -1,0 +1,9 @@
+{
+  "articles": [
+    "process-handles-access-rights.md",
+    "virtual-memory-regions-protection.md",
+    "reading-the-pe-header.md",
+    "thread-lifecycle-synchronization.md",
+    "apcs-alertable-execution.md"
+  ]
+}
